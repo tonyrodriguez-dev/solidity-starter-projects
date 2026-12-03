@@ -1,7 +1,7 @@
 # Solidity Starter Projects
 
-A growing collection of introductory Solidity exercises from José Cruz's
-Blockchain Accelerator, plus [my own projects](my-projects) built on top of them. The projects cover state, modifiers, events,
+A growing collection of introductory Solidity exercises from a Blockchain Accelerator course,
+plus [my own projects](my-projects) built on top of them. The projects cover state, modifiers, events,
 ERC-20 inheritance, contract interfaces, caller identity, access checks and native ETH transfers.
 
 | Contract | What it demonstrates |
